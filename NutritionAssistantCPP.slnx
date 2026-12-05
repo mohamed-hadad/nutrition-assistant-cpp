@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="NutritionAssistantCPP.vcxproj" Id="1cec157f-f5c3-4694-854c-dfd2b8c1f1fa" />
+</Solution>
