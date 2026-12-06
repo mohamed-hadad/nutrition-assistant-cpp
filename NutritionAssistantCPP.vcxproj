@@ -174,6 +174,13 @@
     <ClInclude Include="clsUpdateProfileInfoScreen.h" />
     <ClInclude Include="clsUser.h" />
     <ClInclude Include="clsWelcomeScreen.h" />
+    <ClInclude Include="resource.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="NutritionAssistantCPP.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="resources\NutritionAssistant.ico" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
